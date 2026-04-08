@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>О клинике — Пушок</title>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="main.css">
+    <style>
+        .about-page {
+            padding: 3rem 0;
+            background: #fff;
+        }
+        .about-content {
+            max-width: 1200px; 
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        .about-content h2 {
+            color: #2c5e2e;
+            margin: 1.8rem 0 0.8rem;
+            text-align: center; 
+        }
+        .about-content p {
+            margin-bottom: 1rem;
+            line-height: 1.6;
+            text-align: left; 
+        }
+        .about-content ul {
+            text-align: left;
+            margin: 1rem 0 1rem 2rem;
+            padding-left: 0;
+        }
+        .team-list {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 2rem;
+            margin: 2rem 0;
+            justify-content: center;
+        }
+        .team-member {
+            background: #f9fbf9;
+            border-radius: 24px;
+            padding: 1.5rem;
+            flex: 1 1 220px;
+            text-align: center;
+            transition: transform 0.2s;
+        }
+        .team-member:hover {
+            transform: translateY(-5px);
+        }
+        .team-photo {
+            width: 130px;
+            height: 130px;
+            border-radius: 50%;
+            object-fit: cover;
+            margin: 0 auto 1rem auto;
+            display: block;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        }
+        .team-member h4 {
+            color: #2c5e2e;
+            margin: 0.5rem 0 0.2rem;
+            font-size: 1.2rem;
+        }
+        .team-member p {
+            font-size: 0.9rem;
+            color: #4a5b4a;
+            margin: 0;
+        }
+        .team-member .position {
+            font-weight: 600;
+            margin-top: 0.3rem;
+        }
+        /* Адрес и карта */
+        .map-container {
+            margin: 1.5rem 0;
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+        }
+        iframe {
+            width: 100%;
+            height: 300px;
+            border: 0;
+        }
+        @media (max-width: 768px) {
+            iframe {
+                height: 200px;
+            }
+            .about-content {
+                padding: 0 16px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="container">
+        <div class="logo">
+            <a href="index.html" style="text-decoration: none; color: inherit;">
+                <h1>🐾 Пушок</h1>
+            </a>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="services.html">Услуги</a></li>
+                <li><a href="about.html" style="font-weight: 800;">О клинике</a></li>
+                <li><a href="index.html#appointment">Запись на приём</a></li>
+            </ul>
+        </nav>
+        <div class="contacts">
+            <a href="tel:+89207696969" class="phone">8 (920) 769-69-69</a>
+        </div>
+    </div>
+</header>
+
+<section class="hero">
+    <div class="container">
+        <h2>О центре «Пушок»</h2>
+        <p>Ваша забота плюс наша экспертиза — здоровье питомца</p>
+    </div>
+</section>
+
+<main class="about-page">
+    <div class="container">
+        <div class="about-content">
+            <h2>История и миссия</h2>
+            <p>Ветеринарный центр «Пушок» основан в 2006 году группой единомышленников, которые поставили перед собой цель — сделать качественную ветеринарную помощь доступной и человечной. За годы работы мы спасли тысячи жизней и стали одним из самых доверенных центров в регионе.</p>
+            <p>Наша миссия — не просто лечить, а заботиться о благополучии питомца на всех этапах: от профилактики до реабилитации. Мы верим, что здоровье животного — это результат сочетания профессионализма, современного оборудования и искренней любви к пациентам.</p>
+
+            <h2>Наши принципы</h2>
+            <ul>
+                <li>Индивидуальный подход к каждому пациенту.</li>
+                <li>Использование только сертифицированных лекарств и материалов.</li>
+                <li>Постоянное повышение квалификации врачей.</li>
+                <li>Прозрачность цен и рекомендаций.</li>
+            </ul>
+
+            <h2>Команда</h2>
+            <div class="team-list">
+                <div class="team-member">
+                    <img class="team-photo" src="images/elena.jpg" alt="Елена Ветрова">
+                    <h4>Елена Ветрова</h4>
+                    <p class="position">Главный врач, терапевт</p>
+                    <p>Стаж 15 лет</p>
+                </div>
+                <div class="team-member">
+                    <img class="team-photo" src="images/andrey.jpg" alt="Андрей Сухих">
+                    <h4>Андрей Сухих</h4>
+                    <p class="position">Хирург, онколог</p>
+                    <p>Стаж 12 лет</p>
+                </div>
+                <div class="team-member">
+                    <img class="team-photo" src="images/maria.jpg" alt="Мария Азарова">
+                    <h4>Мария Азарова</h4>
+                    <p class="position">Кардиолог, УЗИ-диагност</p>
+                    <p>Стаж 10 лет</p>
+                </div>
+                <div class="team-member">
+                    <img class="team-photo" src="images/dmitry.jpg" alt="Дмитрий Серегин">
+                    <h4>Дмитрий Серегин</h4>
+                    <p class="position">Заведующий лабораторией</p>
+                    <p>Стаж 8 лет</p>
+                </div>
+            </div>
+
+            <h2>Оборудование и технологии</h2>
+            <p>Мы оснастили клинику современным оборудованием: цифровой рентген, экспертный УЗИ-сканер, эндоскопическая стойка, собственная лаборатория с возможностью проведения биохимических, гематологических и гормональных анализов, а также ПЦР-диагностики. Операционный блок соответствует высоким стандартам, что позволяет выполнять сложные вмешательства.</p>
+
+            <h2>Почему выбирают нас</h2>
+            <ul>
+                <li>Более 18 000 благодарных клиентов</li>
+                <li>Собственная круглосуточная служба экстренной помощи</li>
+                <li>Комфортный стационар с индивидуальным уходом</li>
+                <li>Единая база данных — вся история питомца доступна врачам в любое время</li>
+            </ul>
+
+          <h2>Наш адрес</h2>
+<p>г. Тамбов, ул. Зелёная, д. 10<br>
+Режим работы: ежедневно с 9:00 до 21:00, без выходных<br>
+Телефон: <a href="tel:+89207696969">8 (920) 769-69-69</a></p>
+
+            <div class="map-container">
+                <iframe src="https://yandex.ru/map-widget/v1/?um=constructor%3A9e8d7c1a2b3f4e5d6c7b8a9f0e1d2c3b&source=constructor" allowfullscreen></iframe>
+            </div>
+        </div>
+    </div>
+</main>
+
+<footer>
+    <div class="container">
+                <p>© 2026 Пушок — ветеринарный центр. Забота о ваших питомцах.</p>
+    </div>
+</footer>
+
+</body>
+</html>

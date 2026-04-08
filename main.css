@@ -1,0 +1,269 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Nunito', 'Times New Roman', Times, serif;
+    background: #fefefe;
+    color: #2c3e2f;
+    line-height: 1.5;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 24px;
+}
+
+header {
+    background: #ffffff;
+    box-shadow: 0 1px 4px rgba(0,0,0,0.05);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    padding: 1rem 24px;
+}
+
+.logo h1 {
+    font-size: 1.8rem;
+    font-weight: 800;
+    color: #2c5e2e;
+    margin: 0;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 2rem;
+}
+
+nav a {
+    text-decoration: none;
+    font-weight: 600;
+    color: #2c3e2f;
+    transition: color 0.2s;
+}
+
+nav a:hover {
+    color: #2c5e2e;
+}
+
+.contacts {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.phone {
+    font-weight: 700;
+    font-size: 1.1rem;
+    color: #2c5e2e;
+    text-decoration: none;
+}
+
+.hero {
+    background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('images/hero-bg.jpg') center/cover no-repeat;
+    text-align: center;
+    padding: 4rem 1rem;
+    color: white;
+}
+
+.hero h2 {
+    font-size: 2.4rem;
+    font-weight: 800;
+    color: white;
+    margin-bottom: 1rem;
+}
+
+.hero p {
+    font-size: 1.2rem;
+    color: white;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.features {
+    padding: 4rem 0;
+    background: white;
+}
+
+.features-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 2rem;
+    align-items: stretch;
+}
+
+.feature-card {
+    background: #f9fbf9;
+    border-radius: 24px;
+    padding: 1.8rem 1.2rem;
+    text-align: center;
+    transition: transform 0.2s, box-shadow 0.2s;
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+}
+
+.feature-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 24px rgba(0,0,0,0.05);
+}
+
+.feature-card h3 {
+    font-size: 1.3rem;
+    color: #2c5e2e;
+    margin-bottom: 1rem;
+    font-weight: 700;
+    line-height: 1.3;
+    min-height: 3rem;
+}
+
+.feature-card p {
+    font-size: 0.95rem;
+    color: #4a5b4a;
+    line-height: 1.5;
+    margin: 0;
+    flex-grow: 1;
+}
+
+.about {
+    background: #fefefe;
+    padding: 3rem 0;
+}
+
+.about h2 {
+    font-size: 2rem;
+    color: #2c5e2e;
+    margin-bottom: 1.5rem;
+    text-align: center;
+}
+
+.about p {
+    max-width: 100%;
+    margin: 0 0 1rem 0;
+    font-size: 1.05rem;
+    color: #2c3e2f;
+    text-align: left;
+}
+
+.appointment, .records {
+    background: #ffffff;
+    margin: 2rem 0;
+    padding: 2rem;
+    border-radius: 28px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.03);
+    border: 1px solid #eef0ee;
+}
+
+.appointment h2, .records h2 {
+    color: #2c5e2e;
+    margin-bottom: 1.2rem;
+    font-weight: 700;
+}
+
+input, select, button {
+    width: 100%;
+    padding: 0.8rem 1rem;
+    margin: 0.5rem 0;
+    border-radius: 48px;
+    border: 1px solid #dce5dc;
+    font-family: inherit;
+    font-size: 1rem;
+    background: #fff;
+    transition: border 0.2s;
+}
+
+input:focus, select:focus {
+    outline: none;
+    border-color: #2c5e2e;
+}
+
+button {
+    background: #2c5e2e;
+    color: white;
+    border: none;
+    cursor: pointer;
+    font-weight: 600;
+    transition: background 0.2s;
+}
+
+button:hover {
+    background: #1e4220;
+}
+
+#recordsList {
+    list-style: none;
+    padding: 0;
+}
+
+#recordsList li {
+    background: #f9fbf9;
+    margin: 0.75rem 0;
+    padding: 0.8rem 1rem;
+    border-radius: 48px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+}
+
+.delete-btn {
+    background: #f0d5d5;
+    color: #b15555;
+    border: none;
+    border-radius: 40px;
+    padding: 0.4rem 1rem;
+    cursor: pointer;
+    width: auto;
+    font-weight: 600;
+}
+
+.delete-btn:hover {
+    background: #e6c1c1;
+    color: #8e3e3e;
+}
+
+footer {
+    background: #eef5ee;
+    color: #2c5e2e;
+    text-align: center;
+    padding: 1.5rem 0;
+    margin-top: 2rem;
+    font-size: 0.9rem;
+}
+
+@media (max-width: 768px) {
+    header .container {
+        flex-direction: column;
+        gap: 1rem;
+    }
+    nav ul {
+        gap: 1rem;
+    }
+    .hero h2 {
+        font-size: 1.8rem;
+    }
+    .features-grid {
+        grid-template-columns: 1fr;
+    }
+    .appointment, .records {
+        padding: 1.5rem;
+    }
+    .feature-card {
+        padding: 1.5rem;
+    }
+    .feature-card h3 {
+        min-height: auto;
+    }
+}

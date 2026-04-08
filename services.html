@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Услуги — Пушок</title>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="main.css">
+    <style>
+        .services-detailed {
+            padding: 3rem 0;
+            background: #fff;
+        }
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+        .service-item {
+            background: #f9faf9;
+            border-radius: 24px;
+            padding: 1.5rem;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+            transition: transform 0.2s;
+        }
+        .service-item:hover {
+            transform: translateY(-5px);
+        }
+        .service-item h3 {
+            color: #2c5e2e;
+            margin-bottom: 0.5rem;
+            font-size: 1.4rem;
+        }
+        .service-item p {
+            color: #4a5b4e;
+            margin-bottom: 0.5rem;
+        }
+        .service-price {
+            font-weight: 700;
+            color: #2c5e2e;
+            font-size: 1.1rem;
+            margin-top: 0.5rem;
+        }
+        .cta-button {
+            text-align: center;
+            margin: 2rem 0;
+        }
+        .cta-button a {
+            background: #2c5e2e;
+            color: white;
+            padding: 0.8rem 2rem;
+            border-radius: 40px;
+            text-decoration: none;
+            font-weight: 700;
+            display: inline-block;
+        }
+        .back-link {
+            display: inline-block;
+            margin-top: 2rem;
+            color: #2c5e2e;
+            font-weight: 600;
+            text-decoration: none;
+            border-bottom: 2px solid #2c5e2e;
+        }
+        .hero p {
+            margin-top: 1rem;
+            font-size: 1.2rem;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="container">
+       <div class="logo">
+    <a href="index.html" style="text-decoration: none; color: inherit;">
+        <h1>🐾 Пушок</h1>
+    </a>
+</div>
+        <nav>
+            <ul>
+                <li><a href="services.html" style="font-weight: 800;">Услуги</a></li>
+                <li><a href="about.html">О клинике</a></li>
+                <li><a href="index.html#appointment">Запись на приём</a></li>
+            </ul>
+        </nav>
+        <div class="contacts">
+            <a href="tel:+89207696969" class="phone">8 (920) 769-69-69</a>
+        </div>
+    </div>
+</header>
+
+<section class="hero">
+    <div class="container">
+        <h2>Наши услуги</h2>
+        <p>Полный спектр ветеринарной помощи для ваших питомцев</p>
+    </div>
+</section>
+
+<main class="services-detailed">
+    <div class="container">
+        <div class="services-grid">
+            <div class="service-item"><h3> Вакцинация</h3><p>Вакцинация кошек и собак, комплексные вакцины, бешенство.</p><div class="service-price">от 500 ₽</div></div>
+            <div class="service-item"><h3> Ветаптека</h3><p>Лекарственные препараты, витамины, средства ухода.</p><div class="service-price">по ценам аптеки</div></div>
+            <div class="service-item"><h3> Груминг</h3><p>Стрижка, вычёсывание, чистка ушей, стрижка когтей.</p><div class="service-price">от 1000 ₽</div></div>
+            <div class="service-item"><h3> Зоогостиница</h3><p>Проживание животных в комфортных условиях, уход, выгул.</p><div class="service-price">от 500 ₽/сутки</div></div>
+            <div class="service-item"><h3> Зоомагазин</h3><p>Корма, аксессуары, игрушки, амуниция.</p><div class="service-price">по ценам магазина</div></div>
+            <div class="service-item"><h3> Кардиология</h3><p>Эхокардиография, ЭКГ, лечение сердечно-сосудистых заболеваний.</p><div class="service-price">от 1200 ₽</div></div>
+            <div class="service-item"><h3> Кремация</h3><p>Индивидуальная и общая кремация, ритуальные услуги.</p><div class="service-price">от 2000 ₽</div></div>
+            <div class="service-item"><h3> Лаборатория</h3><p>Анализы крови, мочи, гистология, ПЦР-диагностика.</p><div class="service-price">от 300 ₽</div></div>
+            <div class="service-item"><h3> Лечение переломов</h3><p>Остеосинтез, гипсование, реабилитация после переломов.</p><div class="service-price">от 3000 ₽</div></div>
+            <div class="service-item"><h3> Рентген</h3><p>Цифровой рентген, описание снимков специалистом.</p><div class="service-price">от 800 ₽</div></div>
+            <div class="service-item"><h3> Стационар для животных</h3><p>Круглосуточный стационар, послеоперационный уход, капельницы.</p><div class="service-price">от 1000 ₽/сутки</div></div>
+            <div class="service-item"><h3> Стерилизация</h3><p>Стерилизация и кастрация кошек и собак, лапароскопия.</p><div class="service-price">от 2500 ₽</div></div>
+            <div class="service-item"><h3> Стоматология</h3><p>Удаление зубного камня, лечение зубов, удаление, гигиена.</p><div class="service-price">от 1500 ₽</div></div>
+            <div class="service-item"><h3> Терапия</h3><p>Приём терапевта, диагностика, лечение внутренних заболеваний.</p><div class="service-price">от 800 ₽</div></div>
+            <div class="service-item"><h3> УЗИ</h3><p>Ультразвуковая диагностика всех органов, УЗИ сердца, беременность.</p><div class="service-price">от 1000 ₽</div></div>
+            <div class="service-item"><h3> Хирургическое отделение для животных</h3><p>Плановые и экстренные операции, абдоминальная хирургия, удаление новообразований.</p><div class="service-price">от 3000 ₽</div></div>
+            <div class="service-item"><h3> Чипирование</h3><p>Установка микрочипа, регистрация в базе данных.</p><div class="service-price">от 800 ₽</div></div>
+            <div class="service-item"><h3> Диспансеризация</h3><p>Профилактический осмотр, консультация, вакцинация по графику.</p><div class="service-price">от 800 ₽</div></div>
+            <div class="service-item"><h3> Реанимация</h3><p>Интенсивная терапия, круглосуточное наблюдение, экстренная помощь.</p><div class="service-price">от 1500 ₽/сутки</div></div>
+        </div>
+
+        <div class="cta-button">
+            <a href="index.html#appointment">Записаться на приём</a>
+        </div>
+        <div style="text-align: center;">
+            <a href="index.html" class="back-link">← Вернуться на главную</a>
+        </div>
+    </div>
+</main>
+
+<footer>
+    <div class="container">
+        <p>© 2026 Пушок — ветеринарная клиника. Забота о ваших питомцах.</p>
+    </div>
+</footer>
+
+</body>
+</html>

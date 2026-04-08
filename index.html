@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Пушок — ветеринарный центр</title>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="main.css">
+</head>
+<body>
+
+<header>
+    <div class="container">
+    <div class="logo">
+    <a href="index.html" style="text-decoration: none; color: inherit;">
+        <h1>🐾 Пушок</h1>
+    </a>
+</div>
+        <nav>
+            <ul>
+                <li><a href="services.html">Услуги</a></li>
+                <li><a href="about.html">О клинике</a></li>
+                <li><a href="#appointment">Запись на приём</a></li>
+            </ul>
+        </nav>
+        <div class="contacts">
+            <a href="tel:+89207696969" class="phone">8 (920) 769-69-69</a>
+        </div>
+    </div>
+</header>
+
+<main>
+    <section class="hero">
+        <div class="container">
+            <h2>С заботой о вашем питомце</h2>
+            <p>Ветеринарный центр «Пушок» — профессионализм и любовь к животным</p>
+        </div>
+    </section>
+
+    <section class="features">
+        <div class="container">
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon"></div>
+                    <h3>Широкий спектр услуг</h3>
+                    <p>Терапия, хирургия, онкология, кардиология, офтальмология, стоматология, УЗИ, рентген, стационар, груминг и многое другое.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon"></div>
+                    <h3>Своя лаборатория</h3>
+                    <p>Современное оборудование позволяет проводить все виды анализов быстро и точно.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon"></div>
+                    <h3>Опытная команда</h3>
+                    <p>Врачи с многолетним стажем, которые искренне заботятся о ваших питомцах.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon"></div>
+                    <h3>Ветаптека и зоомагазин</h3>
+                    <p>Всё необходимое для лечения и ухода — под рукой.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="about">
+        <div class="container">
+            
+            <p>Мы помогаем домашним любимцам оставаться здоровыми. Наша главная задача — эффективное лечение, своевременная диагностика и профилактика заболеваний.</p>
+            <p>Мы гордимся наработанным опытом, современным оборудованием и командой профессионалов, которые отдают работе душу. Доверяя нам, вы выбираете ответственный подход и качественную помощь.</p>
+        </div>
+    </section>
+
+    <section id="appointment" class="appointment">
+        <div class="container">
+            <h2>Записаться на приём</h2>
+            <form id="appointmentForm">
+                <input type="text" id="petName" placeholder="Кличка питомца" required>
+                <input type="text" id="ownerName" placeholder="Ваше имя" required>
+                <select id="service">
+                    <option>Терапия</option>
+                    <option>Хирургия</option>
+                    <option>Онкология</option>
+                    <option>Кардиология</option>
+                    <option>Офтальмология</option>
+                    <option>Стоматология</option>
+                    <option>УЗИ</option>
+                    <option>Рентген</option>
+                    <option>Вакцинация</option>
+                    <option>Стационар</option>
+                    <option>Груминг</option>
+                    <option>Лаборатория</option>
+                    <option>Лечение переломов</option>
+                    <option>Чипирование</option>
+                    <option>Диспансеризация</option>
+                    <option>Реанимация</option>
+                </select>
+                <input type="date" id="date" required>
+                <button type="submit">Записать</button>
+            </form>
+        </div>
+    </section>
+
+    <section class="records">
+        <div class="container">
+            <h2>Мои записи</h2>
+            <ul id="recordsList"></ul>
+        </div>
+    </section>
+</main>
+
+<footer>
+    <div class="container">
+        <p>© 2026 Пушок — ветеринарная клиника. Забота о ваших питомцах.</p>
+    </div>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
